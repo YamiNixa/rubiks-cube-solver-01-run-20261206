@@ -498,8 +498,8 @@ function buildPruneTables() {
 const MAX_DEPTH1 = 12;
 const MAX_TOTAL = 22;
 const FALLBACK_TOTAL = 26;
-const BUDGET1 = 40000000;
-const BUDGET2 = 10000000;
+const BUDGET1 = 20000000;
+const BUDGET2 = 5000000;
 
 const cpStack = new Uint8Array((MAX_DEPTH1 + 1) * 8);
 const epStack = new Uint8Array((MAX_DEPTH1 + 1) * 12);
